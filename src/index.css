@@ -51,9 +51,9 @@ body {
 ================================= */
 
 .site-header {
-    background-color: var(--color-crema);
+    background-color: var(--color-azul);
     padding: 22px 0;
-    border-bottom: 2px solid var(--color-azul-claro);
+    border-bottom: 2px solid var(--color-azul-claro);    
 }
 
 .header-inner {
@@ -72,7 +72,7 @@ body {
 
 .nav-links a {
     text-decoration: none;
-    color: var(--color-azul);
+    color: var(--color-blanco);
     font-size: 16px;
     font-weight: 600;
     transition: color 0.3s;
@@ -88,8 +88,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: right;
-    color: var(--color-azul);
-    background-color: rgba(240, 120, 101, 0.15);
+    color: var(--color-blanco);   
     padding: 11px;
     border-radius: 10px;
     transition: color 0.3s, background-color 0.3s, transform 0.3s;
@@ -140,7 +139,26 @@ body {
     font-weight: 800;
     letter-spacing: -1.5px;
     color: var(--color-azul);
-    margin-bottom: 5px;
+    margin-bottom: 5px;  
+}
+
+.hero-etiqueta h2 span {
+    display: inline-block; /*para que se comporte como elemento en línea*/
+    opacity: 0;
+    animation: aparecer-letra 0.2s ease forwards;
+}
+
+@keyframes aparecer-letra {
+    from {
+        opacity: 0; /*invisible*/
+        transform: translateY(2px); /*desplaza la letra 2 píxeles hacia abajo*/
+    }
+
+    to {
+        opacity: 1; /*visible*/
+        transform: translateY(0); /*elimina ese desplazamiento hacia abajo y 
+                                    la devuelve a su posición original*/
+    }
 }
 
 .hero-description {
@@ -312,6 +330,11 @@ body {
     object-fit: contain;
     display: block;
     margin-top: 12px;
+    transition: transform 0.4s ease;
+}
+
+.proyecto-imagen:hover img {
+    transform: scale(1.05);
 }
 
 

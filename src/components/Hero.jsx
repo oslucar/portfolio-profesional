@@ -10,7 +10,19 @@ function Hero() {
                 <div className="hero-content">
 
                     <div className="hero-etiqueta">
-                        <h2>Óscar Lucía</h2>
+                        <h2>           {/* split ->  ["Ó", "s", "c", "a", "r", " ", "L", "u", "c", "í", "a"] */}
+                            {"Óscar Lucía".split("").map((letra, indice) => (                               
+                                <span
+                                    key={indice}               {/*0 * 0.16; 1 * 0.16; 2 * 0.16
+                                                                 Son los tiempos de espera antes de comenzar
+                                                                 la animación de cada letra. Después entra
+                                                                 en juego el CSS*/}
+                                    style={{ animationDelay: `${indice * 0.16}s` }}
+                                >         {/*animationDelay es una propiedad CSS*/}
+                                    {letra === " " ? "\u00A0\u00A0" : letra}
+                                </span>
+                            ))}
+                        </h2>
                         <span>PORTFOLIO · DESARROLLADOR WEB</span>
                     </div>
 
