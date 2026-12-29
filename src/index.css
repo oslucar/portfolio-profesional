@@ -150,14 +150,11 @@ body {
 
 @keyframes aparecer-letra {
     from {
-        opacity: 0; /*invisible*/
-        transform: translateY(2px); /*desplaza la letra 2 píxeles hacia abajo*/
+        opacity: 0; /*invisible*/        
     }
 
     to {
-        opacity: 1; /*visible*/
-        transform: translateY(0); /*elimina ese desplazamiento hacia abajo y 
-                                    la devuelve a su posición original*/
+        opacity: 1; /*visible*/       
     }
 }
 
